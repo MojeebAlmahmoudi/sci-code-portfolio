@@ -1,0 +1,76 @@
+# ========================
+# Environment & Secrets
+# ========================
+.env
+.env.backup
+.env.production
+.env.local
+/auth.json
+
+# ========================
+# Dependencies
+# ========================
+/vendor
+/node_modules
+
+# ========================
+# Build Artifacts
+# ========================
+/public/build
+/public/hot
+/public/storage
+/public/fonts-manifest.dev.json
+
+# ========================
+# Database
+# ========================
+database/database.sqlite
+database/database.sqlite-shm
+database/database.sqlite-wal
+
+# ========================
+# Storage (user uploads)
+# ========================
+/storage/app/public/*
+!/storage/app/public/.gitignore
+/storage/*.key
+/storage/pail
+/storage/logs/*
+!/storage/logs/.gitignore
+/storage/framework/cache/*
+!/storage/framework/cache/.gitignore
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitignore
+/storage/framework/views/*
+!/storage/framework/views/.gitignore
+/storage/temp
+
+# ========================
+# PHP Cache & Tests
+# ========================
+.phpunit.result.cache
+/.phpunit.cache
+_ide_helper.php
+
+# ========================
+# OS & IDE Files
+# ========================
+.DS_Store
+Thumbs.db
+*.log
+/.idea
+/.vscode
+/.cursor/
+/.nova
+/.zed
+/.codex
+/.phpactor.json
+.editorconfig
+
+# ========================
+# Laravel Specific
+# ========================
+Homestead.json
+Homestead.yaml
+/bootstrap/ssr
+/bootstrap/cache/*.php
